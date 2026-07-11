@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joe Kelly — Full Stack Developer &amp; Solutions Engineer</title>
+<meta name="description" content="Joe Kelly — Full Stack Developer and Solutions Engineer. Technical Founder at Fretty, formerly Full Stack Developer / Systems Engineer at Intellisee.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+<div class="grid-bg"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="logo">JK<span class="dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="assets/Joe_Kelly_Software_Resume.pdf" class="nav-cta" target="_blank" rel="noopener">Resume</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <p class="eyebrow reveal">Denver, CO &middot; Available for Full Stack / Solutions Engineering roles</p>
+    <h1 class="hero-title reveal">
+      Joe Kelly
+    </h1>
+    <h2 class="hero-role reveal">
+      <span class="role-text" id="roleText">Full Stack Developer</span>
+    </h2>
+    <p class="hero-summary reveal">
+      Full-stack engineer experienced in React, Node.js, Python, Flutter, and Postgres —
+      with production ownership of APIs, auth, payments, and cloud deployment. Currently
+      building <strong>Fretty</strong> end-to-end as a technical founder; previously shipped
+      computer-vision security infrastructure at <strong>Intellisee</strong>.
+    </p>
+    <div class="hero-actions reveal">
+      <a href="#experience" class="btn btn-primary">View Experience</a>
+      <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+    </div>
+    <div class="hero-stats reveal">
+      <div class="stat">
+        <span class="stat-num">30+</span>
+        <span class="stat-label">Client sites served</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">90%</span>
+        <span class="stat-label">Duplicate alert reduction</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">2</span>
+        <span class="stat-label">SaaS products shipped end-to-end</span>
+      </div>
+    </div>
+  </div>
+  <a href="#experience" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="section" id="experience">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Featured Experience</p>
+    <h2 class="section-title reveal">Where I've built things that ship.</h2>
+
+    <!-- FRETTY — FEATURED -->
+    <article class="feature-card reveal">
+      <div class="feature-visual">
+        <div class="device-mock phone-mock" aria-hidden="true">
+          <div class="device-frame">
+            <div class="device-screen fretty-screen">
+              <div class="fretty-topbar">
+                <span class="fretty-logo">Fretty</span>
+                <span class="fretty-pill">AI Tutor</span>
+              </div>
+              <div class="fretboard" id="fretboard"></div>
+              <div class="fretty-chat">
+                <div class="chat-bubble">That's a Dm7 — try the drop-2 voicing on strings 2–5 🎸</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <span class="visual-note">Screenshot placeholder — drop in real app captures anytime</span>
+      </div>
+      <div class="feature-content">
+        <div class="feature-head">
+          <div>
+            <span class="badge badge-founder">Technical Founder</span>
+            <h3 class="feature-title">Fretty</h3>
+            <p class="feature-meta">November 2025 — Present &middot; Cross-platform guitar learning SaaS</p>
+          </div>
+        </div>
+        <ul class="feature-list">
+          <li>Developed and launched a cross-platform guitar learning SaaS application (iOS, Android, Web) using Flutter, owning the product end-to-end as sole technical founder.</li>
+          <li>Architected backend services with Node.js and Supabase (Postgres) — authentication, API endpoints, webhook processing, and subscription infrastructure (Stripe + Apple IAP) with secure receipt validation and entitlement logic.</li>
+          <li>Designed a dynamic, color-coded fretboard engine with custom state management and interactive rendering for real-time music theory visualization.</li>
+          <li>Integrated an OpenAI-powered AI tutor delivering contextual music theory explanations, chord/scale breakdowns, and fretboard-aware guidance within the app.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Flutter</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Supabase / Postgres</span>
+          <span class="tag">Stripe + Apple IAP</span>
+          <span class="tag">OpenAI API</span>
+          <span class="tag">iOS &middot; Android &middot; Web</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- INTELLISEE — FEATURED -->
+    <article class="feature-card feature-reverse reveal">
+      <div class="feature-visual">
+        <div class="device-mock laptop-mock" aria-hidden="true">
+          <div class="device-frame laptop-frame">
+            <div class="device-screen intellisee-screen">
+              <div class="intellisee-topbar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="intellisee-title">Live Camera Feed &middot; Site 14</span>
+              </div>
+              <div class="intellisee-grid">
+                <div class="cam-tile"><span class="cam-label">CAM 01</span><span class="alert-chip ok">Nominal</span></div>
+                <div class="cam-tile"><span class="cam-label">CAM 02</span><span class="alert-chip warn">Crowd density ↑</span></div>
+                <div class="cam-tile"><span class="cam-label">CAM 03</span><span class="alert-chip ok">Nominal</span></div>
+                <div class="cam-tile"><span class="cam-label">CAM 04</span><span class="alert-chip ok">Nominal</span></div>
+              </div>
+              <div class="intellisee-footer">Repeating Alert Prevention: <strong>−90% duplicate alerts</strong></div>
+            </div>
+          </div>
+        </div>
+        <span class="visual-note">Screenshot placeholder — drop in real dashboard captures anytime</span>
+      </div>
+      <div class="feature-content">
+        <div class="feature-head">
+          <div>
+            <span class="badge badge-role">Full Stack Developer / Systems Engineer</span>
+            <h3 class="feature-title">Intellisee</h3>
+            <p class="feature-meta">June 2023 — November 2025 &middot; Computer-vision security platform</p>
+          </div>
+        </div>
+        <ul class="feature-list">
+          <li>Designed and implemented a Repeating Alert Prevention layer in Python + SQLite, reducing duplicate computer-vision security alerts by <strong>90% across 30+ client sites</strong> while preserving valid detections.</li>
+          <li>Built a real-time demo platform (React, Node.js, WebSockets) streaming live camera feeds with low-latency model inference.</li>
+          <li>Implemented configurable crowd-density monitoring with threshold-based alerting across distributed client sites.</li>
+          <li>Automated camera network provisioning and diagnostics using optimized SQL (SSMS), reducing manual operations overhead.</li>
+          <li>Streamlined data labeling and ingestion pipelines to improve dataset quality and detection accuracy.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Python</span>
+          <span class="tag">SQLite / SQL (SSMS)</span>
+          <span class="tag">React</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">WebSockets</span>
+          <span class="tag">Computer Vision</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section section-alt" id="projects">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Other Projects</p>
+    <h2 class="section-title reveal">Side builds &amp; earlier work.</h2>
+
+    <div class="project-grid">
+      <article class="project-card reveal">
+        <div class="project-glow"></div>
+        <h3 class="project-title">Applywise</h3>
+        <p class="project-desc">
+          Full-stack web application integrating OpenAI APIs to generate tailored cover
+          letters and resume feedback. Designed backend services for document parsing,
+          session-based authentication, chat persistence, MongoDB storage, and dynamic
+          PDF generation — deployed to production on Vercel.
+        </p>
+        <div class="tag-row">
+          <span class="tag tag-sm">React</span>
+          <span class="tag tag-sm">TypeScript</span>
+          <span class="tag tag-sm">Flask</span>
+          <span class="tag tag-sm">MongoDB</span>
+          <span class="tag tag-sm">OpenAI API</span>
+          <span class="tag tag-sm">Vercel</span>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-glow"></div>
+        <h3 class="project-title">AI-Powered Facial Detection System</h3>
+        <p class="project-desc">
+          AWS-hosted real-time facial detection pipeline built with OpenCV on a Raspberry Pi,
+          integrating camera and motion sensor inputs for a residential security prototype.
+        </p>
+        <div class="tag-row">
+          <span class="tag tag-sm">Python</span>
+          <span class="tag tag-sm">OpenCV</span>
+          <span class="tag tag-sm">AWS</span>
+          <span class="tag tag-sm">Raspberry Pi</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section class="section" id="skills">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Toolbox</p>
+    <h2 class="section-title reveal">Skills &amp; technologies.</h2>
+
+    <div class="skills-grid">
+      <div class="skill-group reveal">
+        <h3 class="skill-cat">Languages</h3>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">TypeScript</span><span class="tag">JavaScript</span><span class="tag">Dart</span><span class="tag">SQL</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3 class="skill-cat">Frameworks</h3>
+        <div class="tag-row">
+          <span class="tag">Flutter</span><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Flask</span><span class="tag">Django</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3 class="skill-cat">Databases</h3>
+        <div class="tag-row">
+          <span class="tag">Postgres</span><span class="tag">MongoDB</span><span class="tag">SQLite</span><span class="tag">MySQL</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3 class="skill-cat">Cloud &amp; DevOps</h3>
+        <div class="tag-row">
+          <span class="tag">Vercel</span><span class="tag">AWS</span><span class="tag">Git</span>
+        </div>
+      </div>
+      <div class="skill-group reveal">
+        <h3 class="skill-cat">AI Tools</h3>
+        <div class="tag-row">
+          <span class="tag">OpenAI API</span><span class="tag">Codex</span><span class="tag">Copilot</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EDUCATION ===== -->
+<section class="section section-alt" id="education">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Background</p>
+    <h2 class="section-title reveal">Education &amp; honors.</h2>
+
+    <div class="edu-card reveal">
+      <div class="edu-head">
+        <h3>The University of Iowa</h3>
+        <span class="edu-loc">Iowa City, IA</span>
+      </div>
+      <p class="edu-degree">B.A. Computer Science &middot; Entrepreneurial Management Certificate</p>
+
+      <div class="edu-honors">
+        <span class="honor-chip">NCAA Division I Wrestling — 4-Year Letter Winner</span>
+        <span class="honor-chip">Academic All-Big Ten Award</span>
+        <span class="honor-chip">Dean's List</span>
+      </div>
+
+      <div class="courses">
+        <h4>Relevant Coursework</h4>
+        <div class="tag-row">
+          <span class="tag tag-sm">Algorithms</span>
+          <span class="tag tag-sm">Data Structures</span>
+          <span class="tag tag-sm">Discrete Structures</span>
+          <span class="tag tag-sm">Computer Organization</span>
+          <span class="tag tag-sm">Mobile Computing</span>
+          <span class="tag tag-sm">Networks &amp; Applications</span>
+          <span class="tag tag-sm">Object-Oriented Software Development</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section contact-section" id="contact">
+  <div class="section-inner">
+    <p class="section-eyebrow reveal">Get in touch</p>
+    <h2 class="section-title reveal">Let's build something.</h2>
+    <p class="contact-sub reveal">Open to Full Stack Developer and Solutions Engineer roles.</p>
+
+    <div class="contact-grid reveal">
+      <a href="mailto:jtkelly101@gmail.com" class="contact-card">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">jtkelly101@gmail.com</span>
+      </a>
+      <a href="tel:+13196319498" class="contact-card">
+        <span class="contact-label">Phone</span>
+        <span class="contact-value">(319) 631-9498</span>
+      </a>
+      <a href="https://linkedin.com/in/joetkellycs" target="_blank" rel="noopener" class="contact-card">
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">linkedin.com/in/joetkellycs</span>
+      </a>
+      <div class="contact-card contact-card-static">
+        <span class="contact-label">Location</span>
+        <span class="contact-value">Denver, CO</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Joe Kelly. Built from scratch.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
